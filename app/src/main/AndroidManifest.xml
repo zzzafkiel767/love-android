@@ -27,7 +27,7 @@
     <application
         android:allowBackup="true"
         android:icon="@drawable/love"
-        android:label="${NAME}">
+        android:label="Anjir Lane">
         <!-- You don't have to change the activity class unless you have special needs! !-->
         <activity
             android:name="org.love2d.android.GameActivity"
@@ -35,7 +35,7 @@
             android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
             android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation"
             android:launchMode="singleInstance"
-            android:screenOrientation="${ORIENTATION}">
+            android:screenOrientation="sensorLandscape">
             <!-- Allow app activity re-created -->
             <meta-data android:name="SDL_ENV.SDL_ANDROID_ALLOW_RECREATE_ACTIVITY" android:value="1" />
             <intent-filter>
