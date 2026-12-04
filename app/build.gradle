@@ -10,7 +10,7 @@ android {
     compileSdk 37
 
     defaultConfig {
-        applicationId providers.gradleProperty("app.application_id").getOrElse("org.love2d.android")
+        applicationId providers.gradleProperty("app.application_id").getOrElse("org.ikawkeren.anjirlane.game")
         versionCode providers.gradleProperty("app.version_code").get().toInteger()
         versionName providers.gradleProperty("app.version_name").getOrElse("12.0")
         minSdk 24
